@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "todo-app",
+    "name": "To-Do App",
     "slug": "todo-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -19,7 +19,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "softwareKeyboardLayoutMode": "pan"
     },
     "web": {
       "output": "static",
@@ -33,9 +34,9 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
+          "backgroundColor": "#007AFF",
           "dark": {
-            "backgroundColor": "#000000"
+            "backgroundColor": "#007AFF"
           }
         }
       ]
